@@ -29,7 +29,7 @@ to check your work.
 
 ## Gaps
 
-- 003-US5-AS1
-- one sentence on the risk if nobody checks it
-- a capability the spec assumes exists
-- Engineering lead, Operations Platform"
+- **Scenario with no automated evidence:** 003-US5-AS1
+- **Why it matters:** If nobody checks it, the daily intake report could show wrong or incomplete rates, or leak member identifiers, and supervisors would act on bad numbers.
+- **Unconfirmed capability:** A daily intake report that aggregates volume, routing rates, time to queue and deadline-risk items by type without member identifiers.
+- **Who could confirm it:** Engineering lead, Operations Platform
