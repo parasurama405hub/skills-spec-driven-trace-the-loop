@@ -29,7 +29,7 @@ to check your work.
 
 ## Gaps
 
-- **Scenario with no automated evidence:**
-- **Why it matters:**
-- **Unconfirmed capability:**
-- **Who could confirm it:**
+- 003-US5-AS1
+- one sentence on the risk if nobody checks it
+- a capability the spec assumes exists
+- Engineering lead, Operations Platform"
